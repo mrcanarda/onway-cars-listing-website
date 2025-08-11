@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Onway Cars</title>
+
+  <!-- (Opsiyonel) Manrope fontu -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/general.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/queries.css">
+</head>
+<body>
+  <div class="onway-cars-wrapper">
+    <div class="container">
+
+      <!-- Filtreleme Bölümü -->
+      <div class="sort-section">
+        <div class="sort-container">
+          <div class="left-filters">
+            <div class="sort-group">
+              <label for="brand-select">Marke</label>
+              <select id="brand-select">
+                <option value="">Alle Marken</option>
+                <option value="Mercedes-Benz">Mercedes-Benz</option>
+                <option value="Ford">Ford</option>
+              </select>
+            </div>
+
+            <div class="sort-group">
+              <label for="model-select">Modell</label>
+              <select id="model-select">
+                <option value="">Alle Modelle</option>
+                <option value="Vito">Vito</option>
+                <option value="e-Vito">e-Vito</option>
+                <option value="Transit Custom">Transit Custom</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="right-filters">
+            <div class="sort-group">
+              <label for="sort-select">Nach Preis sortieren</label>
+              <select id="sort-select">
+                <option value="">Standard-Sortierung</option>
+                <option value="low-to-high">Preis: Niedrig zu Hoch</option>
+                <option value="high-to-low">Preis: Hoch zu Niedrig</option>
+              </select>
+            </div>
+
+            <div class="advanced-filter-container">
+              <label for="advanced-filter-btn" style="visibility: hidden;">Erweiterte Filter</label>
+              <button id="advanced-filter-btn" class="advanced-filter-btn">Erweiterte Filter</button>
+
+              <!-- Gelişmiş Filtreler Paneli -->
+              <div id="advanced-filter-panel" class="advanced-filter-panel">
+                <div class="advanced-filter-content">
+                  <h3>Erweiterte Filter</h3>
+
+                  <div class="advanced-filters-grid">
+                    <div class="filter-group">
+                      <label for="km-min">Kilometer von:</label>
+                      <input type="number" id="km-min" placeholder="Min KM">
+                    </div>
+                    <div class="filter-group">
+                      <label for="km-max">Kilometer bis:</label>
+                      <input type="number" id="km-max" placeholder="Max KM">
+                    </div>
+                    <div class="filter-group">
+                      <label for="year-min">Jahr von:</label>
+                      <input type="number" id="year-min" placeholder="Min Jahr">
+                    </div>
+                    <div class="filter-group">
+                      <label for="year-max">Jahr bis:</label>
+                      <input type="number" id="year-max" placeholder="Max Jahr">
+                    </div>
+                    <div class="filter-group">
+                      <label for="transmission-filter">Getriebe:</label>
+                      <select id="transmission-filter">
+                        <option value="">Alle Getriebe</option>
+                        <option value="Manuell">Manuell</option>
+                        <option value="Automatik">Automatik</option>
+                      </select>
+                    </div>
+                    <div class="filter-group">
+                      <label for="fuel-filter">Kraftstoff:</label>
+                      <select id="fuel-filter">
+                        <option value="">Alle Kraftstoffe</option>
+                        <option value="Diesel">Diesel</option>
+                        <option value="Benzin">Benzin</option>
+                        <option value="Elektrik">Elektrik</option>
+                        <option value="Hybrid">Hybrid</option>
+                      </select>
+                    </div>
+                    <div class="filter-group">
+                      <label for="power-min">Leistung von (PS):</label>
+                      <input type="number" id="power-min" placeholder="Min PS">
+                    </div>
+                    <div class="filter-group">
+                      <label for="power-max">Leistung bis (PS):</label>
+                      <input type="number" id="power-max" placeholder="Max PS">
+                    </div>
+                  </div>
+
+                  <div class="filter-actions">
+                    <button id="search-btn" class="search-btn">Suchen</button>
+                    <button id="reset-filters-btn" class="reset-btn">Filter zurücksetzen</button>
+                  </div>
+                </div>
+              </div>
+            </div><!-- /.advanced-filter-container -->
+          </div><!-- /.right-filters -->
+        </div><!-- /.sort-container -->
+      </div><!-- /.sort-section -->
+
+      <!-- Araçlar -->
+      <div class="cars-grid">
+        <!-- Mercedes Benz Vito 111CDI - EN YENİ -->
+        <div class="car-wrapper">
+          <div class="car-card">
+            <a href="https://onwaycars.de/mercedes-benz-vito-111cdi-9/" class="car-link">
+              <div class="car-image-container">
+                <img src="https://onwaycars.de/wp-content/uploads/2025/08/15.webp" alt="Mercedes-Benz Vito 111CDI" class="car-image">
+                <div class="new-badge">Zu verkaufen</div>
+                <div class="image-counter">1/14</div>
+              </div>
+              <div class="car-content">
+                <div class="car-id">ID137</div>
+                <h3 class="car-title">Mercedes-Benz Vito 111CDI</h3>
+                <div class="price-section">
+                  <div class="price">€ 11.900</div>
+                </div>
+                <div class="specs-grid">
+                  <div class="spec-item"><span class="spec-label">Kilometer:</span> 174.246 km</div>
+                  <div class="spec-item"><span class="spec-label">Getriebe:</span> Manuell</div>
+                  <div class="spec-item"><span class="spec-label">Erstzulassung:</span> 03/2019</div>
+                  <div class="spec-item"><span class="spec-label">Kraftstoff:</span> Diesel</div>
+                  <div class="spec-item"><span class="spec-label">Leistung:</span> 114 PS</div>
+                  <div class="spec-item"><span class="spec-label">Verbrauch:</span> 5.8 l/100 km</div>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Mercedes Benz Vito 111CDI - İKİNCİ -->
+        <div class="car-wrapper">
+          <div class="car-card">
+            <a href="https://onwaycars.de/mercedes-benz-vito-111cdi/" class="car-link">
+              <div class="car-image-container">
+                <img src="https://onwaycars.de/wp-content/uploads/2025/08/15.webp" alt="Mercedes-Benz Vito 111CDI" class="car-image">
+                <div class="new-badge">Zu verkaufen</div>
+                <div class="image-counter">1/14</div>
+              </div>
+              <div class="car-content">
+                <div class="car-id">ID150</div>
+                <h3 class="car-title">Mercedes-Benz Vito 111CDI</h3>
+                <div class="price-section">
+                  <div class="price">€ 11.900</div>
+                </div>
+                <div class="specs-grid">
+                  <div class="spec-item"><span class="spec-label">Kilometer:</span> 194.367 km</div>
+                  <div class="spec-item"><span class="spec-label">Getriebe:</span> Manuell</div>
+                  <div class="spec-item"><span class="spec-label">Erstzulassung:</span> 03/2019</div>
+                  <div class="spec-item"><span class="spec-label">Kraftstoff:</span> Diesel</div>
+                  <div class="spec-item"><span class="spec-label">Leistung:</span> 114 PS</div>
+                  <div class="spec-item"><span class="spec-label">Verbrauch:</span> 5.8 l/100 km</div>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Mercedes Benz e-Vito 04 -->
+        <div class="car-wrapper">
+          <div class="car-card">
+            <a href="https://onwaycars.de/mercedes-benz-e-vito-2021-3/" class="car-link">
+              <div class="car-image-container">
+                <img src="https://onwaycars.de/wp-content/uploads/2025/08/d93857ad-2425-41ea-b4e5-6f3877bc6963-1.webp" alt="Mercedes-Benz e-Vito" class="car-image">
+                <div class="new-badge">Zu verkaufen</div>
+                <div class="image-counter">1/11</div>
+              </div>
+              <div class="car-content">
+                <div class="car-id">ID416e</div>
+                <h3 class="car-title">Mercedes-Benz e-Vito</h3>
+                <div class="price-section">
+                  <div class="price">€ 17.850</div>
+                </div>
+                <div class="specs-grid">
+                  <div class="spec-item"><span class="spec-label">Kilometer:</span> 21.736 km</div>
+                  <div class="spec-item"><span class="spec-label">Getriebe:</span> Automatik</div>
+                  <div class="spec-item"><span class="spec-label">Erstzulassung:</span> 05/2021</div>
+                  <div class="spec-item"><span class="spec-label">Kraftstoff:</span> Elektrik</div>
+                  <div class="spec-item"><span class="spec-label">Leistung:</span> 85 kW</div>
+                  <div class="spec-item"><span class="spec-label">Reichweite:</span> 260 km</div>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Mercedes Benz e-Vito 05 -->
+        <div class="car-wrapper">
+          <div class="car-card">
+            <a href="https://onwaycars.de/mercedes-benz-e-vito-2021-2/" class="car-link">
+              <div class="car-image-container">
+                <img src="https://onwaycars.de/wp-content/uploads/2025/08/4e70ee79-dda4-4f08-8d2e-a5b008456f16-1.webp" alt="Mercedes-Benz e-Vito" class="car-image">
+                <div class="new-badge">Zu verkaufen</div>
+                <div class="image-counter">1/13</div>
+              </div>
+              <div class="car-content">
+                <div class="car-id">ID417e</div>
+                <h3 class="car-title">Mercedes-Benz e-Vito</h3>
+                <div class="price-section">
+                  <div class="price">€ 17.850</div>
+                </div>
+                <div class="specs-grid">
+                  <div class="spec-item"><span class="spec-label">Kilometer:</span> 31.796 km</div>
+                  <div class="spec-item"><span class="spec-label">Getriebe:</span> Automatik</div>
+                  <div class="spec-item"><span class="spec-label">Erstzulassung:</span> 05/2021</div>
+                  <div class="spec-item"><span class="spec-label">Kraftstoff:</span> Elektrik</div>
+                  <div class="spec-item"><span class="spec-label">Leistung:</span> 85 kW</div>
+                  <div class="spec-item"><span class="spec-label">Reichweite:</span> 260 km</div>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Mercedes Benz e-Vito 06 -->
+        <div class="car-wrapper">
+          <div class="car-card">
+            <a href="https://onwaycars.de/mercedes-benz-e-vito-2021/" class="car-link">
+              <div class="car-image-container">
+                <img src="https://onwaycars.de/wp-content/uploads/2025/08/89b3fc3a-9935-4200-9e86-ead3bf71e883-1.webp" alt="Mercedes-Benz e-Vito" class="car-image">
+                <div class="new-badge">Zu verkaufen</div>
+                <div class="image-counter">1/11</div>
+              </div>
+              <div class="car-content">
+                <div class="car-id">ID451e</div>
+                <h3 class="car-title">Mercedes-Benz e-Vito</h3>
+                <div class="price-section">
+                  <div class="price">€ 17.850</div>
+                </div>
+                <div class="specs-grid">
+                  <div class="spec-item"><span class="spec-label">Kilometer:</span> 27.253 km</div>
+                  <div class="spec-item"><span class="spec-label">Getriebe:</span> Automatik</div>
+                  <div class="spec-item"><span class="spec-label">Erstzulassung:</span> 05/2021</div>
+                  <div class="spec-item"><span class="spec-label">Kraftstoff:</span> Elektrik</div>
+                  <div class="spec-item"><span class="spec-label">Leistung:</span> 85 kW</div>
+                  <div class="spec-item"><span class="spec-label">Reichweite:</span> 260 km</div>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Mercedes Benz e-Vito Lang 07 -->
+        <div class="car-wrapper">
+          <div class="car-card">
+            <a href="https://onwaycars.de/mercedes-benz-e-vito-2021-4/" class="car-link">
+              <div class="car-image-container">
+                <img src="https://onwaycars.de/wp-content/uploads/2025/08/522937bb-b338-4b73-ac06-948d6d1916ce-1.webp" alt="Mercedes-Benz e-Vito Lang" class="car-image">
+                <div class="new-badge">Zu verkaufen</div>
+                <div class="image-counter">1/12</div>
+              </div>
+              <div class="car-content">
+                <div class="car-id">ID431e</div>
+                <h3 class="car-title">Mercedes-Benz e-Vito Lang</h3>
+                <div class="price-section">
+                  <div class="price">€ 17.850</div>
+                </div>
+                <div class="specs-grid">
+                  <div class="spec-item"><span class="spec-label">Kilometer:</span> 29.364 km</div>
+                  <div class="spec-item"><span class="spec-label">Getriebe:</span> Automatik</div>
+                  <div class="spec-item"><span class="spec-label">Erstzulassung:</span> 05/2021</div>
+                  <div class="spec-item"><span class="spec-label">Kraftstoff:</span> Elektrik</div>
+                  <div class="spec-item"><span class="spec-label">Leistung:</span> 85 kW</div>
+                  <div class="spec-item"><span class="spec-label">Reichweite:</span> 260 km</div>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Ford Transit Custom -->
+        <div class="car-wrapper">
+          <div class="car-card">
+            <a href="https://onwaycars.de/ford-transit-custom-300tdci-2019/" class="car-link">
+              <div class="car-image-container">
+                <img src="https://onwaycars.de/wp-content/uploads/2025/08/10deb04a-4de7-42bc-bdf5-c3753659ac20-1.webp" alt="Ford Transit Custom" class="car-image">
+                <div class="new-badge">Zu verkaufen</div>
+                <div class="image-counter">1/10</div>
+              </div>
+              <div class="car-content">
+                <div class="car-id">ID163</div>
+                <h3 class="car-title">Ford Transit Custom</h3>
+                <div class="price-section">
+                  <div class="price">€ 17.255</div>
+                </div>
+                <div class="specs-grid">
+                  <div class="spec-item"><span class="spec-label">Kilometer:</span> 166.787 km</div>
+                  <div class="spec-item"><span class="spec-label">Getriebe:</span> Manuell</div>
+                  <div class="spec-item"><span class="spec-label">Erstzulassung:</span> 2019</div>
+                  <div class="spec-item"><span class="spec-label">Kraftstoff:</span> Diesel</div>
+                  <div class="spec-item"><span class="spec-label">Leistung:</span> 105 PS</div>
+                  <div class="spec-item"><span class="spec-label">Verbrauch:</span> 5.0 l/100 km</div>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Mercedes Benz Vito 110CDI Lang -->
+        <div class="car-wrapper">
+          <div class="car-card">
+            <a href="https://onwaycars.de/mercedes-benz-vito-110cdi-lang-2020/" class="car-link">
+              <div class="car-image-container">
+                <img src="https://onwaycars.de/wp-content/uploads/2025/08/70137f17-d13d-4d42-ae20-1283dbff08b8-1.webp" alt="Mercedes-Benz Vito 110 CDI Lang" class="car-image">
+                <div class="new-badge">Zu verkaufen</div>
+                <div class="image-counter">1/9</div>
+              </div>
+              <div class="car-content">
+                <div class="car-id">ID325</div>
+                <h3 class="car-title">Mercedes-Benz Vito 110 CDI Lang</h3>
+                <div class="price-section">
+                  <div class="price">€ 13.685</div>
+                </div>
+                <div class="specs-grid">
+                  <div class="spec-item"><span class="spec-label">Kilometer:</span> 114.733 km</div>
+                  <div class="spec-item"><span class="spec-label">Getriebe:</span> Manuell</div>
+                  <div class="spec-item"><span class="spec-label">Erstzulassung:</span> 2020</div>
+                  <div class="spec-item"><span class="spec-label">Kraftstoff:</span> Diesel</div>
+                  <div class="spec-item"><span class="spec-label">Leistung:</span> 102 PS</div>
+                  <div class="spec-item"><span class="spec-label">Verbrauch:</span> 5.8 l/100 km</div>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Mercedes Benz Vito 111CDI -->
+        <div class="car-wrapper">
+          <div class="car-card">
+            <a href="https://onwaycars.de/mercedes-benz-vito-111-cdi-2019-fahrzeuginformationen/" class="car-link">
+              <div class="car-image-container">
+                <img src="https://onwaycars.de/wp-content/uploads/2025/08/1.webp" alt="Mercedes-Benz Vito 111 CDI" class="car-image">
+                <div class="new-badge">Zu verkaufen</div>
+                <div class="image-counter">1/8</div>
+              </div>
+              <div class="car-content">
+                <div class="car-id">ID147</div>
+                <h3 class="car-title">Mercedes-Benz Vito 111 CDI</h3>
+                <div class="price-section">
+                  <div class="price">€ 12.257</div>
+                </div>
+                <div class="specs-grid">
+                  <div class="spec-item"><span class="spec-label">Kilometer:</span> 125.734 km</div>
+                  <div class="spec-item"><span class="spec-label">Getriebe:</span> Manuell</div>
+                  <div class="spec-item"><span class="spec-label">Erstzulassung:</span> 2019</div>
+                  <div class="spec-item"><span class="spec-label">Kraftstoff:</span> Diesel</div>
+                  <div class="spec-item"><span class="spec-label">Leistung:</span> 114 PS</div>
+                  <div class="spec-item"><span class="spec-label">Verbrauch:</span> 5.8 l/100 km</div>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div><!-- /.cars-grid -->
+
+    </div><!-- /.container -->
+  </div><!-- /.onway-cars-wrapper -->
+
+  <!-- JS -->
+  <script src="js/app.js"></script>
+</body>
+</html>

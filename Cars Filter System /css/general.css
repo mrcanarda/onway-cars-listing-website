@@ -1,0 +1,48 @@
+/* GENEL RESET + TEMEL İSKELET */
+.onway-cars-wrapper * {
+    margin: 0 !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
+    font-family: 'Manrope', sans-serif !important;
+  }
+  
+  .onway-cars-wrapper body {
+    font-family: 'Manrope', sans-serif !important;
+    background-color: #f5f5f5 !important;
+    color: #333 !important;
+    line-height: 1.6 !important;
+  }
+  
+  .onway-cars-wrapper .container {
+    max-width: 1200px !important;
+    margin: 0 auto !important;
+    padding: 20px !important;
+  }
+  
+  /* Başlık */
+  .onway-cars-wrapper .header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    color: #fff !important;
+    padding: 20px 0 !important;
+    margin-bottom: 30px !important;
+    border-radius: 10px !important;
+    text-align: center !important;
+  }
+  .onway-cars-wrapper .header h1 {
+    font-size: 2.5rem !important;
+    margin-bottom: 10px !important;
+  }
+  .onway-cars-wrapper .header p {
+    font-size: 1.1rem !important;
+    opacity: 0.9 !important;
+  }
+  
+  /* Footer */
+  .onway-cars-wrapper .footer {
+    text-align: center !important;
+    padding: 30px 0 !important;
+    color: #666 !important;
+    border-top: 1px solid #eee !important;
+    margin-top: 40px !important;
+  }
+  

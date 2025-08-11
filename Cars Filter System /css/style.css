@@ -1,0 +1,334 @@
+/* KOMPONENT / BÖLÜM STİLLERİ */
+
+/* Sort & Filters Bölümü */
+.onway-cars-wrapper .sort-section {
+    background: #fff !important;
+    border-radius: 15px !important;
+    padding: 20px !important;
+    margin-bottom: 30px !important;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08) !important;
+  }
+  .onway-cars-wrapper .sort-container {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    gap: 20px !important;
+  }
+  .onway-cars-wrapper .left-filters {
+    display: flex !important;
+    gap: 20px !important;
+    align-items: center !important;
+  }
+  .onway-cars-wrapper .right-filters {
+    display: flex !important;
+    align-items: center !important;
+    gap: 15px !important;
+    position: relative !important;
+  }
+  .onway-cars-wrapper .sort-group {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+    min-width: 250px !important;
+    position: relative !important;
+  }
+  .onway-cars-wrapper .sort-group label {
+    font-weight: 600 !important;
+    color: #2c3e50 !important;
+    font-size: 0.9rem !important;
+    text-align: center !important;
+  }
+  .onway-cars-wrapper .sort-group select {
+    padding: 12px 15px !important;
+    border: 2px solid #e9ecef !important;
+    border-radius: 8px !important;
+    font-size: 0.9rem !important;
+    transition: border-color 0.3s ease !important;
+    background: #fff !important;
+    cursor: pointer !important;
+  }
+  .onway-cars-wrapper .sort-group select:focus {
+    outline: none !important;
+    border-color: #007bff !important;
+    box-shadow: 0 0 0 3px rgba(0,123,255,0.1) !important;
+  }
+  .onway-cars-wrapper .sort-group select:disabled {
+    background-color: #f8f9fa !important;
+    color: #6c757d !important;
+    cursor: not-allowed !important;
+    opacity: 0.6 !important;
+  }
+  
+  /* Gelişmiş Filtre Buton/Panel */
+  .onway-cars-wrapper .advanced-filter-btn {
+    background: #A6C42D !important;
+    color: #fff !important;
+    border: none !important;
+    padding: 12px 20px !important;
+    border-radius: 8px !important;
+    font-size: 0.9rem !important;
+    font-weight: 500 !important;
+    cursor: pointer !important;
+    transition: background-color 0.3s ease !important;
+  }
+  .onway-cars-wrapper .advanced-filter-btn:hover {
+    background: #8BA825 !important;
+  }
+  .onway-cars-wrapper .advanced-filter-container {
+    position: relative !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 8px !important;
+  }
+  .onway-cars-wrapper .advanced-filter-panel {
+    display: none !important;
+    background: #fff !important;
+    border-radius: 15px !important;
+    padding: 15px !important;
+    margin: 0 !important;
+    margin-top: 15px !important;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1) !important;
+    border: 2px solid #e9ecef !important;
+    position: absolute !important;
+    top: 100% !important;
+    right: 0 !important;
+    width: 380px !important;
+    z-index: 9999 !important;
+    overflow: hidden !important;
+    box-sizing: border-box !important;
+    max-width: 380px !important;
+    min-width: 380px !important;
+  }
+  .onway-cars-wrapper .advanced-filter-panel.show {
+    display: block !important;
+  }
+  .onway-cars-wrapper .advanced-filter-content h3 {
+    margin: 0 !important;
+    margin-bottom: 15px !important;
+    color: #2c3e50 !important;
+    font-size: 1.1rem !important;
+    text-align: center !important;
+    padding: 0 !important;
+    line-height: 1.2 !important;
+  }
+  .onway-cars-wrapper .advanced-filters-grid {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 12px !important;
+    margin: 0 0 20px 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+  .onway-cars-wrapper .filter-group {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    overflow: hidden !important;
+  }
+  .onway-cars-wrapper .filter-group label {
+    font-weight: 600 !important;
+    color: #2c3e50 !important;
+    font-size: 0.9rem !important;
+  }
+  .onway-cars-wrapper .filter-group input,
+  .onway-cars-wrapper .filter-group select {
+    padding: 10px 12px !important;
+    border: 2px solid #e9ecef !important;
+    border-radius: 8px !important;
+    font-size: 0.85rem !important;
+    transition: border-color 0.3s ease !important;
+    background: #fff !important;
+    margin: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    overflow: hidden !important;
+    resize: none !important;
+    outline: none !important;
+  }
+  .onway-cars-wrapper .filter-group input:focus,
+  .onway-cars-wrapper .filter-group select:focus {
+    outline: none !important;
+    border-color: #007bff !important;
+    box-shadow: 0 0 0 3px rgba(0,123,255,0.1) !important;
+  }
+  .onway-cars-wrapper .filter-actions {
+    display: flex !important;
+    justify-content: center !important;
+    gap: 15px !important;
+  }
+  .onway-cars-wrapper .search-btn {
+    background: #A6C42D !important;
+    color: #fff !important;
+    border: none !important;
+    padding: 12px 30px !important;
+    border-radius: 8px !important;
+    font-size: 1rem !important;
+    font-weight: 600 !important;
+    cursor: pointer !important;
+    transition: background-color 0.3s ease !important;
+  }
+  .onway-cars-wrapper .search-btn:hover {
+    background: #8BA825 !important;
+  }
+  .onway-cars-wrapper .reset-btn {
+    background: #6c757d !important;
+    color: #fff !important;
+    border: none !important;
+    padding: 12px 25px !important;
+    border-radius: 8px !important;
+    font-size: 0.9rem !important;
+    font-weight: 500 !important;
+    cursor: pointer !important;
+    transition: background-color 0.3s ease !important;
+  }
+  .onway-cars-wrapper .reset-btn:hover {
+    background: #545b62 !important;
+  }
+  
+  /* Araç Grid & Kartlar */
+  .onway-cars-wrapper .cars-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 25px !important;
+    margin-bottom: 40px !important;
+  }
+  .onway-cars-wrapper .car-wrapper {
+    width: 100% !important;
+    transition: opacity 0.3s ease, transform 0.3s ease !important;
+    opacity: 1 !important;
+    transform: scale(1) !important;
+  }
+  .onway-cars-wrapper .car-wrapper.fade-out {
+    opacity: 0 !important;
+    transform: scale(0.95) !important;
+  }
+  .onway-cars-wrapper .car-card {
+    background: #fff !important;
+    border-radius: 15px !important;
+    overflow: hidden !important;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1) !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+    position: relative !important;
+  }
+  .onway-cars-wrapper .car-card:hover {
+    transform: translateY(-5px) !important;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15) !important;
+  }
+  .onway-cars-wrapper .car-link {
+    text-decoration: none !important;
+    color: inherit !important;
+    display: block !important;
+  }
+  .onway-cars-wrapper .car-link:hover {
+    text-decoration: none !important;
+  }
+  .onway-cars-wrapper .car-image-container {
+    position: relative !important;
+    height: 250px !important;
+    overflow: hidden !important;
+  }
+  .onway-cars-wrapper .car-image {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    transition: transform 0.3s ease !important;
+  }
+  .onway-cars-wrapper .car-card:hover .car-image {
+    transform: scale(1.05) !important;
+  }
+  .onway-cars-wrapper .new-badge {
+    position: absolute !important;
+    top: 15px !important;
+    left: 15px !important;
+    background: #d92305 !important;
+    color: #fff !important;
+    padding: 5px 12px !important;
+    border-radius: 20px !important;
+    font-size: 0.8rem !important;
+    font-weight: bold !important;
+    z-index: 999 !important;
+  }
+  .onway-cars-wrapper .image-counter {
+    position: absolute !important;
+    bottom: 15px !important;
+    right: 15px !important;
+    background: rgba(0,0,0,0.7) !important;
+    color: #fff !important;
+    padding: 5px 10px !important;
+    border-radius: 15px !important;
+    font-size: 0.8rem !important;
+    z-index: 999 !important;
+  }
+  .onway-cars-wrapper .car-content {
+    padding: 20px !important;
+  }
+  .onway-cars-wrapper .car-id {
+    font-weight: 500 !important;
+    color: #333 !important;
+    font-size: 0.85rem !important;
+    margin-bottom: 10px !important;
+    text-align: left !important;
+  }
+  .onway-cars-wrapper .car-title {
+    font-size: 1.3rem !important;
+    font-weight: 600 !important;
+    margin-bottom: 10px !important;
+    color: #2c3e50 !important;
+  }
+  .onway-cars-wrapper .car-features {
+    font-size: 0.9rem !important;
+    color: #666 !important;
+    margin-bottom: 15px !important;
+    line-height: 1.4 !important;
+    display: none !important;
+  }
+  .onway-cars-wrapper .price-section { margin-bottom: 15px !important; }
+  .onway-cars-wrapper .price {
+    font-size: 1.8rem !important;
+    font-weight: bold !important;
+    color: #28a745 !important;
+    margin-bottom: 5px !important;
+  }
+  .onway-cars-wrapper .price-label {
+    display: inline-block !important;
+    padding: 4px 12px !important;
+    border-radius: 15px !important;
+    font-size: 0.8rem !important;
+    font-weight: 500 !important;
+    margin-bottom: 10px !important;
+  }
+  .onway-cars-wrapper .price-good {
+    background: #d4edda !important;
+    color: #155724 !important;
+    display: none !important;
+  }
+  .onway-cars-wrapper .price-neutral {
+    background: #e2e3e5 !important;
+    color: #6c757d !important;
+  }
+  
+  /* Özellik grid */
+  .onway-cars-wrapper .specs-grid {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 10px !important;
+    margin-bottom: 20px !important;
+  }
+  .onway-cars-wrapper .spec-item {
+    font-size: 0.75rem !important;
+    color: #666 !important;
+  }
+  .onway-cars-wrapper .spec-label {
+    font-weight: 500 !important;
+    color: #333 !important;
+  }
+  

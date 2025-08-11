@@ -1,0 +1,65 @@
+/* MEDIA QUERIES */
+
+@media (max-width: 768px) {
+    .onway-cars-wrapper .cars-grid {
+      grid-template-columns: repeat(2, 1fr) !important;
+    }
+    .onway-cars-wrapper .sort-container {
+      flex-direction: column !important;
+      gap: 15px !important;
+      align-items: stretch !important;
+    }
+    .onway-cars-wrapper .left-filters {
+      flex-direction: column !important;
+      gap: 15px !important;
+      align-items: stretch !important;
+    }
+    .onway-cars-wrapper .right-filters {
+      flex-direction: column !important;
+      gap: 15px !important;
+      align-items: stretch !important;
+    }
+    .onway-cars-wrapper .sort-group {
+      min-width: auto !important;
+      width: 100% !important;
+    }
+    .onway-cars-wrapper .advanced-filter-panel {
+      width: 100% !important;
+      max-width: 100% !important;
+      min-width: auto !important;
+      right: auto !important;
+      left: 0 !important;
+    }
+    .onway-cars-wrapper .advanced-filters-grid {
+      grid-template-columns: 1fr !important;
+    }
+    .onway-cars-wrapper .filter-actions {
+      flex-direction: column !important;
+      align-items: center !important;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .onway-cars-wrapper .cars-grid {
+      grid-template-columns: 1fr !important;
+    }
+    .onway-cars-wrapper .sort-section {
+      padding: 15px !important;
+    }
+    .onway-cars-wrapper .sort-container {
+      gap: 12px !important;
+    }
+    .onway-cars-wrapper .left-filters {
+      gap: 12px !important;
+    }
+    .onway-cars-wrapper .right-filters {
+      gap: 12px !important;
+    }
+    .onway-cars-wrapper .advanced-filter-panel {
+      padding: 12px !important;
+    }
+    .onway-cars-wrapper .advanced-filters-grid {
+      gap: 10px !important;
+    }
+  }
+  
